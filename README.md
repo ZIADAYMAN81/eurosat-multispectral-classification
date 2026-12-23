@@ -6,6 +6,8 @@
 
 Classifies **Sentinel-2 satellite images** into 10 land-cover types (crops, forest, highway, industrial, residential, river, sea and more) using **all 13 spectral bands**, not just red, green and blue. It compares the fully connected deep network explored in the coursework with a compact convolutional network added in this version, both in **PyTorch**.
 
+![The spectral CNN reaches 98.7% test accuracy with 0.30 million parameters, against 85.2% with 111 million for the fully connected network, and it is at least as accurate on every land-cover type](docs/results.png)
+
 ## Results (held-out test set, 2,759 images)
 
 | Model | Parameters | **Test accuracy** | Weighted F1 | Macro ROC-AUC | CPU training time |
